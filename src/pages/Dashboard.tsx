@@ -1,0 +1,5 @@
+export const Dashboard = () => {
+    return (
+        <h1>Hello, from Dashboard!</h1>
+    );
+};
